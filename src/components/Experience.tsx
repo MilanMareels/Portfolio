@@ -1,10 +1,16 @@
 const Experience = () => {
   const timelineItems = [
     {
-      title: "Lead Software Developer & Tester - AP Gaming Community",
-      period: "2025 - Heden",
+      title: "Software Developer - Yitch",
+      period: "2026 - Heden",
       description:
-        "Als Lead Software Developer en Tester ben ik verantwoordelijk voor de realisatie van een schaalbare full-stack webapplicatie voor de AP Gaming Community.",
+        "Verantwoordelijk voor de ontwikkeling en implementatie van bedrijfskritische MES- en MOM-oplossingen ter digitalisering en optimalisatie van productieprocessen. Binnen deze rol werk ik aan grootschalige, internationale softwaretrajecten, waaronder het digitaliseren van productielijnen voor What's Cooking in Polen.",
+      align: "left",
+    },
+    {
+      title: "Lead Software Developer & Tester - AP Gaming Community",
+      period: "2025 - 2026",
+      description: "Als Lead Software Developer en Tester ben ik verantwoordelijk voor de realisatie van een schaalbare full-stack webapplicatie voor de AP Gaming Community.",
       align: "right",
     },
     {

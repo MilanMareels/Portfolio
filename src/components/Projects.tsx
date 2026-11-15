@@ -17,14 +17,6 @@ const Projects = () => {
       github: "https://github.com/GardenGuru2324?tab=repositories",
     },
     {
-      title: "Clocky",
-      description: "Een heel simpele applicatie waarmee studenten hun gewerkte uren eenvoudig kunnen inklokken en beheren.",
-      image: "/clocky.webp",
-      technologies: ["Angular", "MongoDB", "Node.js", "Express"],
-      liveDemo: "https://www.clocky.be",
-      github: "https://github.com/MilanMareels/Clocky-Frontend",
-    },
-    {
       title: "AP Gaming Hub",
       description: "Een full-stack webapplicatie waarmee studenten plekken kunnen reserveren en informatie kunnen vinden over de AP Gaming Hub.",
       image: "/ap-gaming.webp",
