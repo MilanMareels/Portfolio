@@ -18,7 +18,7 @@ const Hero = () => {
             <div className="flex flex-col sm:flex-row gap-4">
               <a href="#projects">
                 <button className="bg-blue-600 text-white px-8 py-4 rounded-button font-semibold hover:bg-blue-700 transition-colors cursor-pointer whitespace-nowrap">
-                  Bekijk Projecten
+                  Bekijk Projecten ja
                 </button>
               </a>
               <a href="/CV - Milan Mareels.pdf" download>
